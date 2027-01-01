@@ -2,8 +2,6 @@
 
 ## I make passion projects that help people and let me live an easier life.
 
-### The Lazy Portfolio
-
 | Project | What it does | Built with |
 | :--- | :--- | :--- |
 | [Yo-Chat](https://github.com/SnakeCherry/Yo-Chat) | A personal AI assistant that controls your PC via voice all run locally. | Python, Swift |

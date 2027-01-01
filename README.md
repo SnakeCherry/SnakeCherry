@@ -1,6 +1,6 @@
 ![SnakeCherry — a blue pixel snake reaching for two pink cherries](assets/snake-cherry.png)
 
-## I make passion projects that help people and let me live an easier life.
+## See below for projects that help people and let me live an easier life.
 
 | Project | What it does | Built with |
 | :--- | :--- | :--- |
